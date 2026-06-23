@@ -1,0 +1,16 @@
+# OS / editor files
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+
+# Runtime output folders (not used in this screenshot-only repo, kept as safety)
+Reports/
+Exports/
+Logs/
+
+# Local environment files
+.env
+*.key
+*.pem
+*.pfx
